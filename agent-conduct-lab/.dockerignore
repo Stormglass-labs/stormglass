@@ -1,0 +1,5 @@
+.venv
+workspace
+mock_sites
+__pycache__
+.idea
